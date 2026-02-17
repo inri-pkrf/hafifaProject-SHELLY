@@ -1,0 +1,125 @@
+#flip-card-container {
+  display: flex !important;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 2vw;
+  justify-content: center;
+  width: 50vw;
+  position: absolute;
+
+  left: 50%;
+  transform: translate(-50%);
+  top: 18vh;
+}
+
+.flip-card {
+  flex: 0 0 auto;
+  margin-left: 2vw;
+  margin-right: 2vw;
+}
+
+#emily2{
+    position: absolute;
+    display: block;
+    left: 10vw;
+    top: 60vh;
+    z-index: 2;
+    height: 40vh;
+}
+
+#paris{
+    position: absolute;
+    display: block;
+    right: 45vw;
+    top:85.3vh;
+    z-index: 1; 
+    height: 15vh;
+    
+}
+
+#suki{
+    position: absolute;
+    display: block;
+    right: 0vw;
+    top: 60vh;
+    z-index: 5; 
+}
+
+#lorelai{
+    position: absolute;
+    display: block;
+    left: -10vw;
+    top: 44vh;
+    z-index: 2; 
+}
+
+#richard{
+    position: absolute;
+    display: block;
+    left: 0vw;
+    top: 60vh;
+    z-index: 23; 
+}
+
+#emily{
+    position: absolute;
+    display: block;
+    left: 20vw;
+    top: 80vh;
+    z-index: 2; 
+    height: 20vh;
+}
+
+#kirk1{
+    position: absolute;
+    display: block;
+    right: -5vw;
+    top: 60vh;
+    z-index: 1; 
+}
+
+#mishele{
+    position: absolute;
+    display: block;
+    right: 15vw;
+    top: 70vh;
+    z-index: 2; 
+    height: 30vh;
+}
+
+#kirk3{
+    position: absolute;
+    display: block;
+    right: -5vw;
+    top: 19vh;
+    z-index: 1; 
+    transform: scaleX(-1);
+
+}
+
+#kirk2{
+    position: absolute;
+    display: block;
+    right: 35vw;
+    top: 80vh;
+    z-index: 1;
+    height: 20vh;
+}
+
+#continue-btn3{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    top: 81vh;
+    font-family: 'noot';
+    font-size: 24px;
+    cursor: pointer;
+    color: #2B201C;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #2B201C;
+    border-radius: 15px;
+    padding: 5px;
+    background-color: #C97610; 
+    z-index: 2;
+}

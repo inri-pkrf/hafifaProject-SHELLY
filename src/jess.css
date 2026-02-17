@@ -1,0 +1,139 @@
+#rory-jess-headline{
+    position: absolute;
+    display: block;
+    top: 10vh;
+    left: 50%;
+    transform: translateX(-50%);  
+    font-family: 'noot';  
+    color: #2B201C;
+    font-size: 4vh;
+}
+
+#rory-jess-text {
+    position: absolute;
+    display: block;
+    top: 20vh;
+    left: 50%;
+    transform: translateX(-50%);  
+    direction: rtl;  
+    text-align: center;
+    font-family: 'noot';
+    font-size: 1.7vw;
+    color: #2B201C;
+}   
+
+#rory20{
+    position: absolute;
+    display: block;
+    top: 54vh;
+    left: 0vw;
+
+}   
+#rory21{
+    position: absolute;
+    display: block;
+    top: 54vh;
+    left: 38vw;
+
+}   
+#rory22{
+    position: absolute;
+    display: block;
+    top: 54vh;
+    left: 74vw;
+
+}       
+
+#rory-jess-text2{
+    position: absolute;
+    display: block;
+    top: 30vh;
+    right: 3vw; 
+    direction: rtl;  
+    text-align: center;
+    font-family: 'roni';
+    font-size: 2.5vw;
+    color: #4b1b4b;
+    width: 20vw;
+}
+
+#twist-btn{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    top: 42vh;
+    width: 20vw;
+    direction: rtl;
+    text-align: center;
+    font-family: 'noot';
+    font-size: 24px;
+    cursor: pointer;
+    color: #2B201C;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #2B201C;
+    border-radius: 15px;
+    padding: 10px;
+    background-color: #C97610;
+}
+
+#second-headline{
+    position: absolute;
+    display: block;
+    top: 10vh;
+    left: 50%;
+    transform: translateX(-50%);  
+    font-family: 'noot';  
+    color: #2B201C;
+    font-size: 4vh;
+    text-align: center;
+}
+
+.carousel {
+  display: block;
+  position: absolute;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  top: 30vh;
+  left: 50%;
+  transform: translateX(-50%);
+  
+}
+
+.carousel-image {
+  width: 20vw;
+  height: 45vh;
+  border-radius: 12px;
+  transition: 0.4s ease;
+}
+
+#carousel-btn{
+    font-family: 'noot';
+    font-size: 24px;
+    cursor: pointer;
+    color: #2B201C;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #2B201C;
+    border-radius: 15px;
+    padding: 5px;
+    background-color: #C97610;
+}
+
+#after-carousel-btn{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    top: 80vh;
+    font-family: 'noot';
+    font-size: 24px;
+    cursor: pointer;
+    color: #2B201C;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #2B201C;
+    border-radius: 15px;
+    padding: 5px;
+    background-color: #C97610;
+}

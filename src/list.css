@@ -1,0 +1,36 @@
+
+@font-face {
+    font-family: 'roni';
+    src: url('assets/fonts/OHRoniEshel-Regular-MFW.woff');
+}
+
+#summary {
+    font-family: 'roni';
+    font-size: 38px;
+    line-height: 1.5;
+    width: 60vw;
+    position: absolute;
+    display: block;
+    direction: rtl;
+    text-align: center;
+    left: 50%;
+    transform: translate(-50%);
+    top: 25vh;
+}
+
+#continue-btn{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    top: 45vh;
+    font-family: 'noot';
+    font-size: 24px;
+    cursor: pointer;
+    color: #2B201C;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #2B201C;
+    border-radius: 15px;
+    padding: 5px;
+    background-color: #C97610;
+}

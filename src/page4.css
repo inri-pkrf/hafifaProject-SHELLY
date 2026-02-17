@@ -1,0 +1,162 @@
+#page4-starter{
+    position: absolute;
+    display: block;
+    direction: rtl;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%);
+    width: 45vw;
+    top: 20vh;
+    font-family: 'noot';
+    font-size: 28px;
+    line-height: 1.5;
+    color: #2B201C;
+}
+
+#what-btn{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    top: 40vh;
+    font-family: 'noot';
+    font-size: 24px;
+    cursor: pointer;
+    color: #2B201C;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #2B201C;
+    border-radius: 15px;
+    padding: 5px;
+    background-color: #C97610;
+    direction: rtl;
+}
+
+.fade-button {
+  opacity: 1;
+  transition: opacity 0.6s ease;
+}
+
+.fade-button.fade-out {
+  opacity: 0;
+}
+
+#love1{
+    position: absolute;
+    display: block;
+    left: 5vw;
+    top: 80vh;
+    z-index: 2; 
+    height: 20vh;
+}
+
+#love2{
+    position: absolute;
+    display: block;
+    right: 5vw;
+    top: 65vh;
+    z-index: 1;
+    height: 30vh;
+}
+
+#love3{
+    position: absolute;
+    display: block;
+    right: 90vw;
+    top: 5vh;
+    z-index: 1;
+    height: 15vh;
+    transform: rotate(15deg);
+}
+
+#love4{
+    position: absolute;
+    display: block;
+    right: 15vw;
+    top: 45vh;
+    z-index: 1; 
+    height: 15vh;
+    transform: scaleX(-1);
+    transform: rotate(-30deg);
+}
+
+#love5{
+    position: absolute;
+    display: block;
+    right: 60vw;
+    top: 60vh;
+    z-index: 2; 
+    height: 28vh;
+}
+
+#love6{
+    position: absolute;
+    display: block;
+    right: 5vw;
+    top: 5vh;
+    z-index: 1; 
+    height: 40vh;
+    transform: rotate(-15deg);
+}
+
+#love7{
+    position: absolute;
+    display: block;
+    left: 10vw;
+    top: 30vh;
+    z-index: 23; 
+    height: 20vh;
+    transform: rotate(-30deg);
+}   
+
+#cupid{
+    position: absolute;
+    display: block;
+    left: 60vw;
+    top: 70vh;
+    z-index: 2; 
+    height: 35vh;
+}
+
+#lips{
+    position: absolute;
+    display: block;
+    left: 20vw;
+    top: 5vh;
+    z-index: 2; 
+    height: 15vh;
+}
+
+#lorelai3{
+    position: absolute;
+    display: block;
+    left: 30vw;
+    top: 20vh;
+    z-index: 1; 
+    height: 30vh;
+    cursor: pointer;
+}
+
+#rory4{
+    position: absolute;
+    display: block;
+    left: 52vw;
+    top: 20vh;
+    z-index: 1; 
+    height: 30vh;
+    cursor: pointer;
+}
+
+#choose{
+    position: absolute;
+    display: block;
+    direction: rtl;
+    left: 50%;
+    text-align: center;
+    transform: translate(-50%);
+    width: 45vw;
+    top: 55vh;
+    font-family: 'noot';
+    font-size: 28px;
+    line-height: 1.5;
+    color: #2B201C;
+}

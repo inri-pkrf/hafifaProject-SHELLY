@@ -1,0 +1,183 @@
+#rory30{
+    position: absolute;
+    display: block;
+    top: 52vh;
+    left: -5vw;
+    height: 52vh;
+    z-index: 4;
+}
+
+#rory31{
+    position: absolute;
+    display: block;
+    top: 54vh;
+    left: 30vw;
+    z-index: 3;
+
+}   
+#rory32{
+    position: absolute;
+    display: block;
+    top: 20vh;
+    left: 70vw;
+    height: 55vh;
+
+}   
+#rory33{
+    position: absolute;
+    display: block;
+    top: 55vh;
+    left: 8.5vw;      
+    z-index: 3;
+}
+
+#rory34{
+    position: absolute;
+    display: block;
+    top: 55vh;
+    right: 0vw;
+    height: 53vh;
+    z-index: 3;
+}
+
+#rory35{
+    position: absolute;
+    display: block;
+    top: 45vh;
+    left: 70vw;
+     z-index: 1;
+}
+
+#rory36{
+    position: absolute;
+    display: block;
+    top: 34vh;
+    left: -2vw;
+    height: 45vh;
+    z-index: 1;
+}
+#rory37{
+    position: absolute;
+    display: block;
+    top: 54vh;
+    left: 50vw;
+    z-index: 3;
+}
+#rory38{
+    position: absolute;
+    display: block;
+    top: 39vh;
+    left: 14vw;
+    z-index: 2;
+
+}
+#rory39{
+    position: absolute;
+    display: block;
+    top: 66vh;
+    left: 20vw; 
+    height: 35vh;
+    z-index: 3;
+}
+#rory40{
+    position: absolute;
+    display: block;
+    top: 67vh;
+    left: 38vw;
+    z-index: 3;
+}
+
+#logan-headline{
+    position: absolute;
+    display: block;
+    top: 5vh;
+    left: 50%;
+    transform: translateX(-50%);  
+    font-family: 'noot';  
+    color: #2B201C;
+    font-size: 5vh;
+}
+
+#heart1{
+    position: absolute;
+    display: block;
+    left: 50vw;
+    top: 16vh;
+   
+}
+
+#heart2{
+    position: absolute;
+    display: block;
+    left: 40vw;
+    top: 5vh;
+}
+
+#heart3{
+    position: absolute;
+    display: block;
+    left: 60vw;
+    top: 5vh;
+}
+
+#heart4{
+    position: absolute;
+    display: block;
+    left: 35vw;
+    top: 12vh;
+}
+
+#heart5{
+    position: absolute;
+    display: block;
+    left: 64vw;
+    top: 12vh;
+}
+
+#heart6{
+    position: absolute;
+    display: block;
+    left: 40vw;
+    top: 17vh;
+}
+#heart7{
+    position: absolute;
+    display: block;
+    left: 60vw;
+    top: 16vh;
+}
+#heart8{
+    position: absolute;
+    display: block;
+    left: 50vw;
+    top: 4vh;
+}
+
+#logan-headline2{
+    position: absolute;
+    display: block;
+    top: 19vh;
+    left: 47vw;
+    font-family: 'noot';  
+    color: #2B201C;
+    font-size: 4vh;
+}
+
+#logan-next-btn{
+    position: absolute;
+    left: 52vw;
+    top: 40vh;
+    width: 10vw;
+    direction: rtl;
+    text-align: center;
+    font-family: 'noot';
+    font-size: 24px;
+    cursor: pointer;
+    color: #2B201C;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #2B201C;
+    border-radius: 15px;
+    padding: 10px;
+    background-color: #C97610;
+}

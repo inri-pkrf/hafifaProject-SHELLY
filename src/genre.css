@@ -1,0 +1,145 @@
+.dean{
+    position: absolute;
+    display: block;
+    height: 32vh;
+    bottom: -3vh;
+    right: 15vw;
+    z-index: 1;
+}
+
+.dean-text{
+    opacity: 0;
+    display: block;
+    position: absolute;
+    top: 70vh;
+    right: 20vw;
+}
+
+.dean-container:hover .dean-text{
+    opacity: 1;
+}
+
+#suki {
+    position: absolute;
+    display: block;
+    height: 47vh;
+    bottom: -6.5vh;
+    right: -6vw;
+}
+
+#lukes{
+    height: 15vh;
+    position: absolute;
+    display: block;
+    left: 36vw;
+    bottom: 0vh;
+}
+
+#logan{
+    position: absolute;
+    display: block;
+    bottom: 0vh;
+    height: 10vh;
+    left: 2vw;
+}
+
+.logan-text{
+    display: block;
+    position: absolute;
+    top: 65vh;
+    left: 5vw;
+    opacity: 0;
+}
+
+.logan-container:hover .logan-text{
+    opacity: 1;
+}
+
+#luke{
+    position: absolute;
+    display: block;
+    bottom: 0vh;
+    right: 29vw;
+    z-index: 2;
+    height: 35vh;
+}
+
+.luke-text{
+    display: block;
+    position: absolute;
+    right: 30vw;
+    top: 60vh;
+    opacity: 0;
+}
+
+.luke-container:hover .luke-text{
+    opacity: 1;
+}
+
+.jess-text{
+    display: block;
+    position: absolute;
+    right: 68vw;
+    top: 60vh;
+    opacity: 0;
+}
+
+.girls-text{
+    display: block;
+    position: absolute;
+    right: 55vw;
+    top: 55vh;
+    opacity: 0;
+}
+
+.girls-container:hover .girls-text{
+    opacity: 1;
+}
+
+.jess-container:hover .jess-text{
+    opacity: 1;
+}
+
+
+#girls{
+    position: absolute;
+    display: block;
+    bottom: -6vh;
+    left: 26vw;
+    height: 50vh;
+}
+
+#jess{
+    position: absolute;
+    display: block;
+    bottom: -8vh;
+    height: 40vh;
+    left: 17vw;
+}
+
+#house{
+    position: absolute;
+    display: block;
+    bottom: -2vh;
+    left: -1vw;
+    height: 40vh;
+}
+
+#candle{
+      position: absolute;
+    display: block;
+    height: 10vh;
+    bottom: 0vh;
+    z-index: 2;
+    right: 15vw;
+}
+
+#headline-2{
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    font-family: 'roni';
+    font-size: 5vh;
+    top: 5vh;
+     color: #2B201C;
+}
